@@ -9,6 +9,6 @@
       {"item": "graphite", "amount": 2},
     ],
     "category": "liquid",
-    "speed": 20,
+    "liquidcapacity": 20,
     "research": "plated-conduit"
 }
