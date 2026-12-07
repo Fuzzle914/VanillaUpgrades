@@ -1,5 +1,5 @@
 {
-    "type": "PlatedConduit",
+    "type": "ArmoredConduit",
     "name": "No Shitting Conduit",
     "description": "Anti-leak anti-shitting thingy.",
     "health": 45,
